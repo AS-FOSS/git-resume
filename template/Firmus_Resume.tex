@@ -163,7 +163,7 @@
     \small
     \item Lead security on production AI releases serving up to 600K customers: an AI chatbot, AI business insights (BAS generation), and an external MCP server.
     \item Write the security requirements and control sets for AI products, agents, and MCP servers: prompt injection, data exposure, tool allow-listing, model evasion, and data poisoning.
-    \item Run AI threat and risk assessments (OWASP LLM Top 10, MITRE ATLAS). Integrated Promptfoo and PyRIT into the AI chatbot's CI pipeline for automated LLM red-teaming, and Promptfoo into the MCP server's pipeline for MCP security testing.
+    \item Run AI threat and risk assessments (OWASP LLM Top 10, MITRE ATLAS). Integrated Promptfoo and PyRIT into the AI chatbot's CI pipeline for automated LLM red-teaming, and Promptfoo into the MCP server's Buildkite pipeline for MCP security testing.
     \item Define policy-as-code guardrails and reference patterns, and wrote the security prompts engineers use in agentic IDEs for secure code and MCP configuration review.
 \end{itemize}
 
@@ -228,13 +228,13 @@
 \projheading{Security agent harness}{Personal project}
 \begin{itemize}
     \small
-    \item Built a harness that runs open-source agentic security scanners from one place: teams onboard their repositories, watch scans run, and review the results.
+    \item Built a harness that runs open-source agentic security scanners from one place: teams onboard their repositories, watch scans run, and review the results. Runs the safe-anything harness today and is designed to take others.
     \item Model-agnostic: runs on OpenRouter today and is designed to take AWS Bedrock or Azure AI Foundry models.
 \end{itemize}
 \projheading{Security education tool}{Personal project}
 \begin{itemize}
     \small
-    \item Built a tool for delivering security education to engineering teams across an organisation.
+    \item Built a ticker that shows an organisation's AppSec practices on meeting-room screens and laptops (via a Chrome extension), keeping secure practices visible to engineering teams.
 \end{itemize}
 \end{resumesection}
 
